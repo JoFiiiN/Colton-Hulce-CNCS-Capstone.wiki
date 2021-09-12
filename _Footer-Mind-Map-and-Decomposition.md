@@ -2,6 +2,10 @@
 ![](https://github.com/ColtonHulce/Colton-Hulce-CNCS-Capstone/blob/main/ProjectMindMap.png)
 
 Decomposition/Notes:
+# Client
+
+Our client is Adam and the Leahy Center. They will be our first point of contact in terms of getting the project flushed out, and figure out what the best medium to create the project in will be. Meeting with them can also better help us figure out more information such as length, depth, and the level of tech knowledge the audience we create this for will have.
+
 # Testing and Research
 **Testing Environment**
 
@@ -15,9 +19,7 @@ The research will be conducted using a variety of source types. This will includ
 
 Varying types of documentation will be helpful, depending on what we are currently working on. When doing testing we should be taking screenshots of more important screens and configurations, and screen record the tests that we run so that we can review/use it to better explain the process and how it can be prevented. For research, we should be taking notes as per usual and keeping a list of all beneficial sources (Zotero will be great with this). All documentation should be saved both on Google Drive in a shared folder, as well as on GitHub (https://github.com/ColtonHulce/Colton-Hulce-CNCS-Capstone/wiki)).
 
-# Client
 
-Our client is Adam and the Leahy Center. They will be our first point of contact in terms of getting the project flushed out, and figure out what the best medium to create the project in will be. Meeting with them can also better help us figure out more information such as length, depth, and the level of tech knowledge the audience we create this for will have.
 
 # **Presentation Format**
 
