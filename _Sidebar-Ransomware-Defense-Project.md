@@ -1,1 +1,0 @@
-This will be the hub for the Ransomware Defense for Small Organizations project.
