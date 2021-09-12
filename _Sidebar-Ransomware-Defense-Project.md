@@ -1,1 +1,0 @@
-This will be my hub for the Ransomware Defense project
