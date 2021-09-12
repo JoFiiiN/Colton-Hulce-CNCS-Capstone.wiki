@@ -1,5 +1,5 @@
 # Mind Map
-
+![](https://github.com/ColtonHulce/Colton-Hulce-CNCS-Capstone/blob/main/ProjectMindMap.png)
 
 Decomposition/Notes:
 # Testing and Research
