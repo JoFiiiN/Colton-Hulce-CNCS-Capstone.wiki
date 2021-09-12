@@ -7,7 +7,7 @@
 | [2](references#2) | [Calder, A. (2021) The Ransomware Threat Landscape: Prepare for, Recognise and Survive Ransomware Attacks. IT Governance Ltd](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=6476587).
 | | This offers more information regarding ransomware, and also gets into how to prevent and deal with attacks. |
 | [3](references#3) | [Richardson, R. and North, M. (2017) Ransomware: Evolution, Mitigation and Prevention. Faculty Publications (Kennesaw State University).](https://digitalcommons.kennesaw.edu/cgi/viewcontent.cgi?article=5312&context=facpubs).
-| | |
+| | An article that offers good information about the history, and methods of ransomware attacks.|
 | [4](references#4) | 
 | |
 | [5](references#5) | 
