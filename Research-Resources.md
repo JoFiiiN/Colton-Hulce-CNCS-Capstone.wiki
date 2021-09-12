@@ -10,8 +10,8 @@
 | | An article that offers good information about the history, and methods of ransomware attacks.|
 | [4](references#4) |  [Bajpai, P. and Enbody, R. (2020) Attacking Key Management in Ransomware. IT Professional](https://www-computer-org.cobalt.champlain.edu/csdl/magazine/it/2020/02/09049295/1ixt5HdNpgk).
 | | This details a number of types of ransomware attacks in good detail. It will also prove useful when we begin testing.
-| [5](references#5) | 
-| |
+| [5](references#5) | [Medhat, M., Gaber, S., and Abdelbaki, N. (2018) A New Static-Based Framework for Ransomware Detection. DASC/PiCom/DataCom/CyberSciTech](https://www-computer-org.cobalt.champlain.edu/csdl/pds/api/csdl/proceedings/download-article/17D45XwUAL1/pdf).
+| | This discusses a new framework for ransomware detection.
 | [6](references#6) | 
 | |
 | [7](references#7) | 
