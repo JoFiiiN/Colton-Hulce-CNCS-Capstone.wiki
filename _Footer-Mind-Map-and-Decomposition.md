@@ -1,7 +1,7 @@
 # Mind Map
 ![](https://github.com/ColtonHulce/Colton-Hulce-CNCS-Capstone/blob/main/ProjectMindMap.png)
 
-Decomposition/Notes:
+**Decomposition/Notes**:
 # Client
 
 Our client is Adam and the Leahy Center. They will be our first point of contact in terms of getting the project flushed out, and figure out what the best medium to create the project in will be. Meeting with them can also better help us figure out more information such as length, depth, and the level of tech knowledge the audience we create this for will have.
