@@ -9,7 +9,7 @@
 | [3](references#3) | [Richardson, R. and North, M. (2017) Ransomware: Evolution, Mitigation and Prevention. Faculty Publications (Kennesaw State University).](https://digitalcommons.kennesaw.edu/cgi/viewcontent.cgi?article=5312&context=facpubs).
 | | An article that offers good information about the history, and methods of ransomware attacks.|
 | [4](references#4) |  [Bajpai, P. and Enbody, R. (2020) Attacking Key Management in Ransomware. IT Professional](https://www-computer-org.cobalt.champlain.edu/csdl/magazine/it/2020/02/09049295/1ixt5HdNpgk).
-| |
+| | This details a number of types of ransomware attacks in good detail. It will also prove useful when we begin testing.
 | [5](references#5) | 
 | |
 | [6](references#6) | 
