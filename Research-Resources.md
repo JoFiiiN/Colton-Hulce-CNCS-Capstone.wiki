@@ -8,5 +8,15 @@
 | | GNS3 Documentation on security issues and mitigation measures for GNS3 |
 | [4](references#4) | 
 | |
-| [4](references#4) | 
+| [5](references#5) | 
+| |
+| [6](references#6) | 
+| |
+| [7](references#7) | 
+| |
+| [8](references#8) | 
+| |
+| [9](references#9) | 
+| |
+| [10](references#10) | 
 | |
