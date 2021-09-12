@@ -2,11 +2,11 @@
 
 | | Citation |
 | -- | -- |
-| [1](references#1) | [Hassan, N. (2019) Ransomware Revealed : A Beginner's Guide to Protecting and Recovering from Ransomware Attacks. Apress L. P.](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=5974948).
+| [1](references#1) | [Hassan, N. (2019) Ransomware Revealed: A Beginner's Guide to Protecting and Recovering from Ransomware Attacks. Apress L. P.](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=5974948).
 |  | This will offer a good amount of information regarding ransomware fundamentals. |
-| [2](references#2) | 
-| |  |
-| [3](references#3) | 
+| [2](references#2) | [Calder, A. (2021) The Ransomware Threat Landscape: Prepare for, Recognise and Survive Ransomware Attacks. IT Governance Ltd](https://ebookcentral-proquest-com.cobalt.champlain.edu/lib/champlain/detail.action?docID=6476587).
+| | This offers more information regarding ransomware, and also gets into how to prevent and deal with attacks. |
+| [3](references#3) | [Richardson, R. and North, M. (2017) Ransomware: Evolution, Mitigation and Prevention. Faculty Publications (Kennesaw State University).](https://digitalcommons.kennesaw.edu/cgi/viewcontent.cgi?article=5312&context=facpubs).
 | | |
 | [4](references#4) | 
 | |
