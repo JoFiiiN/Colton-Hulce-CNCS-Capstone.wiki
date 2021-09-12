@@ -22,7 +22,7 @@ Client
 Our client is Adam and the Leahy Center. They will be our first point of contact in terms of getting the project flushed out, and figure out what the best medium to create the project in will be. Meeting with them can also better help us figure out more information such as length, depth, and the level of tech knowledge the audience we create this for will have.
 
 
-**Presentation Format**
+# **Presentation Format**# 
 
 As of right now, this is the most difficult to pin down, as there are many options and we still need to meet with Adam and the Leahy Center to get more information. Some options that would work well would be a seminar-Esque meeting/video (COVID may deter us from something in-person) or a website (could make use of both written and visual instructions).
 
