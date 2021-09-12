@@ -18,7 +18,7 @@
 | | This piece offers more good information regarding ransomware prevention which will be useful in our research.
 | [8](references#8) | [Mohurle, S. and Patil, M. (2017) A brief study of wannacry threat: Ransomware attack 2017. International Journal of Advanced Research in Computer Science](https://sbgsmedia.in/2018/05/10/2261f190e292ad93d6887198d7050dec.pdf).
 | | This piece gives us a good understanding of a great real-world example (wannacry) of a large ransomware attack.
-| [9](references#9) | 
-| |
-| [10](references#10) | 
-| |
+| [9](references#9) | [Kolodenker, E., Koch, W., Stringhini, G., Egele, M. (2017) PayBreak: Defense Against Cryptographic Ransomware. ACM](https://dl.acm.org/doi/pdf/10.1145/3052973.3053035).
+| | This piece offers a great amount of information in regards to cryptographic ransomware defense, which will be super helpful for research.
+| [10](references#10) | [Moore, C. (2016) Detecting Ransomware with Honeypot techniques. IEEE](https://marjon.repository.guildhe.ac.uk/id/eprint/17517/1/Detecting%20ransomware%20with%20honeypot%20techniques_Moore.pdf).
+| | This piece offers an interesting method of ransomware detection, in which Moore talks about using honeypot decoys as a way to try and catch ransomware attacks.
