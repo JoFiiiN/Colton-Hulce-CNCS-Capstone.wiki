@@ -8,7 +8,7 @@ Our team is working to create resources for small organizations regarding the pr
 
 # Objectives
 
-* Research
+##  Research
 > [1](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/2)
 
 > [2](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/issues/3)
