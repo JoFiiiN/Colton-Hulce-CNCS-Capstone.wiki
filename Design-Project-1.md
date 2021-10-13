@@ -2,6 +2,10 @@
 
 Our team is working to create resources for small organizations regarding the prevention and mitigation of ransomware attacks. 
 
+# [Project Board](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/1)
+
+> This is where our group project board is found. It is set up so that we can easily see the tasks that are still open and need to be addressed, and access all of our documentation quickly and easily.
+
 # Objectives
 
 * Research
