@@ -1,2 +1,2 @@
 # Week 2 (1/24-1/28)
-> 
+> This week, the team really focused on getting our structure and goals set and planned out. We flushed out all of our goals for the sprint and began creating our script for the main video (this will also turn into the bulk of our written portion of the project). For the script creation, we primarily focused on how we want to structure the video out, and establish what we want to show in the video so that we have a more solidified idea of what we will need to test and record for demonstration purposes. Beyond that, we established a weekly meeting time which we are using to get together, talk about our own personal progress on the project, and talk about any larger questions/ideas we may have.
