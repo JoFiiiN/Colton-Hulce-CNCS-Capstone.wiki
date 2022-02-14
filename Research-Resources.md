@@ -22,3 +22,5 @@
 | | This piece offers a great amount of information in regards to cryptographic ransomware defense, which will be super helpful for research.
 | [10](references#10) | [Moore, C. (2016) Detecting Ransomware with Honeypot techniques. IEEE](https://marjon.repository.guildhe.ac.uk/id/eprint/17517/1/Detecting%20ransomware%20with%20honeypot%20techniques_Moore.pdf).
 | | This piece offers an interesting method of ransomware detection, in which Moore talks about using honeypot decoys as a way to try and catch ransomware attacks.
+| [11](references#11) | [Atwood, Hulce, Najdek, Zimmerman (2021) Ransomware Defense for Small Businesses - Constraints and Implications](https://docs.google.com/document/d/19T59QdRgxKcZUiuAtSj5JZ7wZqW10k-3yL9iETmzllI/edit?usp=sharing).
+| | This is our capstone paper from the Fall semester. It contains all of our information and research that we are going back and reviewing (aside from research for specific assignments). It helps keep all of our ideas in one place so that if we have a question we can easily find the answer.
