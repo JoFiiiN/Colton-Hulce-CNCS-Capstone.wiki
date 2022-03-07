@@ -8,3 +8,4 @@
 
 # Kanban Tasks
 > The Kanban Board is found [here](https://github.com/Awesomehood/RansomwareDefenseSmallOrg/projects/2).
+> My personal Kanban Board is found [here](https://github.com/ColtonHulce/Colton-Hulce-CNCS-Capstone/projects/1).
