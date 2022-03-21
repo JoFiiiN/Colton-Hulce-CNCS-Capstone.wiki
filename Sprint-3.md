@@ -7,6 +7,6 @@
 > * If there is time, begin editing the videos
 
 # Discrete Tasks
-> Review my sections before filming
-> Make sure we can all access the VMs remotely
-> Schedule time with team to film
+> * Review my sections before filming
+> * Make sure we can all access the VMs remotely
+> * Schedule time with team to film
