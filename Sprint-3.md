@@ -10,3 +10,4 @@
 > * Review my sections before filming
 > * Make sure we can all access the VMs remotely
 > * Schedule time with team to film
+> * Do personal research on ransomware
