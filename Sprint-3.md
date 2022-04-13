@@ -1,5 +1,5 @@
 # Deliverable Statement
-> For this portion of the sprint, we are testing our ransomware on our VMs and filming for our videos.
+> For this sprint, we are testing our ransomware on our VMs and filming for our videos. We will also be editing if there is time.
 
 # Objectives
 > * Complete filming for our videos (End-User and SysAdmin)
