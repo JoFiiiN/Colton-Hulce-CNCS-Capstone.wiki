@@ -24,3 +24,6 @@
 
 # Week 10 (3/28-4/1)
 > This week, the team and I have our filming for video 1 wrapped up, and have begun editing. We are hoping to get through this quickly so we can get it to Joe Williams for review. We now have to begin recording for video 2, but that shouldn't take too long to complete. We are also in the process of converting our scripts into a written format, which shouldn't take long as it is just taking what exists and making it a written piece rather than a script. On top of these, we also have to make a PowerPoint for the training, but that we can get done in a night or two. We are closing in well on our goals and I am very excited for the final deliverables for this.
+
+# Week 11 (4/4-4/8)
+> This week we got a good amount of work done. We have begun meeting 3 times a week, twice in person and once remotely. When we met we worked on our VMs, found where we will get our ransomware from, and have everything setup for us to each do our testing (if we continue with each doing different ransomware). As of right now I am planning on demoing WannaCry, and I have been looking into it for my individual research. Additionally, we have begun making our slides. They are in early stages now but we are just getting them built slowly and structuring them similarly to the video. We are moving along well and will be ready to show this thing off soon!
