@@ -27,3 +27,9 @@
 
 # Week 11 (4/4-4/8)
 > This week we got a good amount of work done. We have begun meeting 3 times a week, twice in person and once remotely. When we met we worked on our VMs, found where we will get our ransomware from, and have everything setup for us to each do our testing (if we continue with each doing different ransomware). As of right now I am planning on demoing WannaCry, and I have been looking into it for my individual research. Additionally, we have begun making our slides. They are in early stages now but we are just getting them built slowly and structuring them similarly to the video. We are moving along well and will be ready to show this thing off soon!
+
+# Week 12 (4/11-4/15)
+> This week we focused on getting our first video ready to go. We made sure that we didn't want to make any last-minute changes, and completed the editing of the end-user video. Additionally, we worked on recording the System Admin video. While not finished, we now have a good amount of recording done. We also sent out the end-user video to Joe Williams and are now waiting for a response.
+
+# Week 13 (4/18-4/22
+> This week we got a lot of great work done. We got our ransomware testing done and recorded, got a lot of work on each of the presentations done, and our System Admin video is coming along nicely. We still have a little bit of work to do, but we are very close with all deliverables. This upcoming week we have multiple meetings setup so that we can just get together and get the rest of this project done. It is looking great, and it is so close to ready. I will link the videos (if allowed) as soon as they are ready.
