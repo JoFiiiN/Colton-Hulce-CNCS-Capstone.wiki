@@ -1,4 +1,4 @@
-# This will be the main spot for me to show my references.
+# This is where you can find the references that I have used for the project.
 
 | | Citation |
 | -- | -- |
