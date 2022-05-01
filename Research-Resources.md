@@ -24,3 +24,11 @@
 | | This piece offers an interesting method of ransomware detection, in which Moore talks about using honeypot decoys as a way to try and catch ransomware attacks.
 | [11](references#11) | [Atwood, Hulce, Najdek, Zimmerman (2021) Ransomware Defense for Small Businesses - Constraints and Implications](https://docs.google.com/document/d/19T59QdRgxKcZUiuAtSj5JZ7wZqW10k-3yL9iETmzllI/edit?usp=sharing).
 | | This is our capstone paper from the Fall semester. It contains all of our information and research that we are going back and reviewing (aside from research for specific assignments). It helps keep all of our ideas in one place so that if we have a question we can easily find the answer.
+| [12](references#12) | [Latto (2020) What is WannaCry?](https://www.avast.com/c-wannacry).
+| | This is an article written by Nica Latto for Avast. I utilized this as a source for my WannaCry Research found on the group GitHub.
+| [13](references#13) | [CISA (2017) What is WannaCry/Wannacrypt0r?](https://www.cisa.gov/uscert/sites/default/files/FactSheets/NCCIC%20ICS_FactSheet_WannaCry_Ransomware_S508C.pdf).
+| | This is a piece from the NCCIC and CISA with more technical information about WannaCry and how it works. I utilized this for my research.
+| [14](references#14) | [NIST (2017) CVE-2017-0143](https://nvd.nist.gov/vuln/detail/CVE-2017-0143).
+| | This is the specific vulnerability page regarding WannaCry on the NIST website. Offers more technical information regarding the vulnerability which I used for research.
+| [15](references#15) | [NHS Digital (2017) WannaCry Ransomware Using SMB Vulnerability](https://digital.nhs.uk/cyber-alerts/2017/cc-1411).
+| | Another technical piece on how WannaCry works, which I used for my research.
